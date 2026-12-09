@@ -189,6 +189,24 @@
               "updated_at": "2026-10-20T10:36:51Z"
             }
           }
+        },
+        "2.0.13": {
+          "changelog": "缩小二进制体积\n支持vnts到vnt的端口映射\n修复已知问题",
+          "updated_at": "2026-12-09T09:54:05Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/maxsusu/FnDepot/releases/download/VNT2%26VNTS2/VNT2_2.0.13_x86_64.fpk",
+              "sha256": "c33bf2c95aacde5962a732372802529fc13473ff59b126edc589fd0291592bf4",
+              "size": 13738503,
+              "updated_at": "2026-12-09T09:54:04Z"
+            },
+            "arm": {
+              "download_url": "https://github.com/maxsusu/FnDepot/releases/download/VNT2%26VNTS2/VNT2_2.0.13_aarch64.fpk",
+              "sha256": "01dd96134faad1c5a86e4e74748dd975f6eb347a12b973478624c1c20952907e",
+              "size": 13522744,
+              "updated_at": "2026-12-09T09:54:05Z"
+            }
+          }
         }
       }
     },
@@ -268,6 +286,24 @@
               "sha256": "4d9a586ee80bfa2408705b6d866bce137aceb2baea4c0847ca55ee1f5d6c4b36",
               "size": 3594617,
               "updated_at": "2026-10-20T10:10:25Z"
+            }
+          }
+        },
+        "2.0.9": {
+          "changelog": "支持远程桌面使用此服务进行中继(https://github.com/vnt-dev/vnt-remote)",
+          "updated_at": "2026-12-09T10:05:20Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/maxsusu/FnDepot/releases/download/VNT2%26VNTS2/VNTS2_2.0.9_x86_64.fpk",
+              "sha256": "069758eb39d4553408be6237d926d1c97033fb233a50965304069154cfaa4e76",
+              "size": 3755176,
+              "updated_at": "2026-12-09T10:05:20Z"
+            },
+            "arm": {
+              "download_url": "https://github.com/maxsusu/FnDepot/releases/download/VNT2%26VNTS2/VNTS2_2.0.9_aarch64.fpk",
+              "sha256": "8558be73cbb5b9ed2b52c3849cfde5485cb56febde48cf3255f0af0233425a70",
+              "size": 3627867,
+              "updated_at": "2026-12-09T10:05:21Z"
             }
           }
         }
